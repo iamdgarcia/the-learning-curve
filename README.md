@@ -265,6 +265,7 @@ Code: [voice-agents-playground](https://github.com/iamdgarcia/voice-agents-playg
 
 
 
+| **pipecat-governance** | Governance loop for voice agents: review conversations, turn business feedback into versionable eval scenarios, ship with regression scorecards. White-label ready for agencies | Python + YAML contracts; Governance Console (roadmap) on pipecat-ui shadcn registry | [Code](https://github.com/iamdgarcia/pipecat-governance) |
 ## 🛠️ Recommended Stack
 
 The tools used across every project in this repo — organised by what you need, not what they sell.
