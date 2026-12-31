@@ -164,6 +164,7 @@ Standalone real-world implementations organized by category. Each folder has its
 | Project | Description |
 |---|---|
 | [litellm-novita-gateway](https://github.com/iamdgarcia/litellm-novita-gateway) | Self-hosted LiteLLM gateway with Redis cache and Novita AI — one-click Railway deploy |
+| [curvecast](https://github.com/iamdgarcia/curvecast) | Lightweight Ubuntu streaming studio: one FFmpeg encode to Twitch/YouTube/Kick at once, one-click camera setup, background removal (person-focus), MP4 recording and browser panel. Linux take on midudev/midulive |
 
 
 
